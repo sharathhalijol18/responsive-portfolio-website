@@ -1,0 +1,204 @@
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+
+/* NAVBAR */
+.navbar {
+    background: #0f172a;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #38bdf8 !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+
+/* HOME */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.welcome {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.home h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.home h1 span {
+    color: #38bdf8;
+}
+
+.home h2 {
+    color: #cbd5e1;
+    margin: 15px 0;
+}
+
+.home p {
+    color: #94a3b8;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.home .btn {
+    margin: 15px 10px 0 0;
+}
+
+
+/* PROFILE CIRCLE */
+.profile {
+    width: 250px;
+    height: 250px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 70px;
+    font-weight: bold;
+    margin: auto;
+}
+
+
+/* ALL SECTIONS */
+.section {
+    padding: 80px 0;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.title span {
+    color: #38bdf8;
+}
+
+
+/* CARDS */
+.card-box {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.card-box:hover {
+    transform: translateY(-8px);
+}
+
+.card-box h3 {
+    color: #38bdf8;
+}
+
+.card-box p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+
+/* PROJECT BUTTON */
+.project-btn {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+/* CONTACT FORM */
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+}
+
+#message {
+    color: #38bdf8;
+    margin-top: 15px;
+}
+
+
+/* FOOTER */
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+    color: #94a3b8;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .home {
+        text-align: center;
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+    .home h1 {
+        font-size: 40px;
+    }
+
+    .home p {
+        margin: auto;
+    }
+
+    .profile {
+        width: 190px;
+        height: 190px;
+        font-size: 50px;
+        margin-top: 50px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
